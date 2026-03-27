@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+nav {
+  background-color: yellow;
+  padding: 1rem;
+}
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-around;
+  padding: 0;
+  margin: 0;
+}
+nav ul li {
+  display: inline;
+}
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  background-color: lightblue;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
